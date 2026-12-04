@@ -1,0 +1,5 @@
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f2c879;
+  outline-offset: 3px;
+}
